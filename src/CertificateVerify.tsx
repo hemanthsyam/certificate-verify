@@ -332,7 +332,7 @@ export default function CertificateVerify() {
                 className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white shadow-lg hover:shadow-xl transition-all px-8"
               >
                 <Fingerprint className="mr-2 h-5 w-5" />
-                Run Advanced Verification
+                Run Verification
               </Button>
             </div>
 
