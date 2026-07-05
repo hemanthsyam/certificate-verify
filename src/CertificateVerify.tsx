@@ -41,7 +41,7 @@ export default function CertificateVerify() {
   const [verificationStep, setVerificationStep] = useState(0);
   const [toastMessage, setToastMessage] = useState("");
 
-  const API_URL = "https://script.google.com/macros/s/AKfycbxt4O1-Gb9_p7V8tLQYihNLX1eZUzgNMUZY-2YxK8ILbreAy96Wu2NcGtR938D3dqJh8w/exec";
+  const API_URL = "https://script.google.com/macros/s/AKfycbyj3AS84-mp-BtpapHOaO3htY5Lm5gd95ouQwggQzQJSDGXdQV4E0c2t0RVIaewSjs2Zg/exec";
 
   // Check URL parameters on load
   useEffect(() => {
